@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2375-construct-smallest-number-from-di-string](https://github.com/PawanBhati097/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PawanBhati097/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PawanBhati097/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3019-number-of-changing-keys](https://github.com/PawanBhati097/Leetcode/tree/master/3019-number-of-changing-keys) |
 ## Stack
 |  |
 | ------- |
