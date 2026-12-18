@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/PawanBhati097/Leetcode/tree/master/0598-range-addition-ii) |
 | [0836-rectangle-overlap](https://github.com/PawanBhati097/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0970-powerful-integers](https://github.com/PawanBhati097/Leetcode/tree/master/0970-powerful-integers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PawanBhati097/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/PawanBhati097/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PawanBhati097/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/PawanBhati097/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
